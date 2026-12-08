@@ -1,0 +1,31 @@
+export const documentData = {
+  institution: "Institut International 2I",
+  documentNumber: "21-2026-REL-94FC9831BF574FFD",
+  internalNumber: "#0099",
+  documentType: "Relevé de notes",
+  student: "Emmanuel Jobed KOUSSILA",
+  matricule: "222IB1399",
+  anneeAcademique: "2025-2026",
+  semestre:"S2",
+  niveau:"L1",
+  class:"L1BTP",
+  filiere:"BATIMENT & TRAVAUX PUBLICS",
+  dateDeCreation:"30/11/2026",
+  expiration:"30/11/2031",
+  verification:4,
+  signer: "Jean Mathurin NZIKOU",
+  signerRole: "Directeur Général",
+  phone: "+242 05 620 0544",
+  validator: "KAYA Stephanass",
+  validatorPhone: "068575456",
+  validationDate: "04/12/2026 à 13:26",
+  verificationDate: "07/12/2026 à 10:42:19",
+  subjects: [
+    { name: "Développement Web", credits: 4, grade: "15,00" },
+    { name: "Base de données", credits: 4, grade: "17,00" },
+    { name: "Algorithmique", credits: 4, grade: "13,00" },
+    { name: "Réseaux informatiques", credits: 4, grade: "16,00" },
+    { name: "Langage C", credits: 4, grade: "14,00" },
+    { name: "Mathématiques", credits: 4, grade: "12,00" }
+  ]
+};
