@@ -9,7 +9,7 @@ export default function PreviewCard({ data }) {
     <div className="notice"><strong>Vérification visuelle recommandée</strong>
       <p>Assurez-vous que ce document correspond exactement à celui que vous avez reçu.</p></div>
     <div className={`preview-paper ${fullscreen ? "preview-fullscreen" : ""}`}>
-      <img className="preview-image" src="/pdf.jpg" alt="Aperçu du relevé de notes" />
+      <img className="preview-image" src="/Bul2I.png" alt="Aperçu du relevé de notes" />
       {fullscreen && <button className="close-fullscreen" onClick={() => setFullscreen(false)}><Minimize2 size={16}/> Fermer</button>}
     </div>
     <div className="preview-controls">
