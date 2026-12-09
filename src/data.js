@@ -8,7 +8,7 @@ export const documentData = {
   anneeAcademique: "2025-2026",
   semestre:"S2",
   niveau:"L1",
-  class:"L1BTP",
+  classe:"L1BTP",
   filiere:"BATIMENT & TRAVAUX PUBLICS",
   dateDeCreation:"30/11/2026",
   expiration:"30/11/2031",
